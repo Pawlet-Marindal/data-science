@@ -1,0 +1,5 @@
+# Untuk melatih model prediksi (latih_ulang.py dan notebook). Dasbor cukup requirements.txt.
+-r requirements.txt
+torch>=2.2
+matplotlib>=3.8
+jupyter

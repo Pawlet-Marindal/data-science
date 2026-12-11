@@ -1,0 +1,554 @@
+data_sampai,tanggal,nama,prediksi,model,kategori
+2026-08-29,2026-08-30,Bio Creamy,3.9508562373193503,lstm,Snack/Creamy Treat
+2026-08-29,2026-08-30,Bolt,1.4791448508571388,lstm,Lainnya
+2026-08-29,2026-08-30,Bolt Dog,1.746295283287088,lstm,Makanan Anjing
+2026-08-29,2026-08-30,Bolt Kitten,1.905973585290551,lstm,Lainnya
+2026-08-29,2026-08-30,Botol Dot,3.906439854145487,lstm,Aksesori
+2026-08-29,2026-08-30,Cat Choize Adult,9.452091050264993,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,Cat Choize Kitten,6.740668359997869,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,Cheeser,4.185667990799467,lstm,Lainnya
+2026-08-29,2026-08-30,Clean Nest,3.794910226938526,lstm,Pasir Kucing
+2026-08-29,2026-08-30,Dog Choize,1.889955609630227,lstm,Makanan Anjing
+2026-08-29,2026-08-30,Double Plate,2.021089439084808,lstm,Aksesori
+2026-08-29,2026-08-30,Excel,5.2545355177538795,lstm,Lainnya
+2026-08-29,2026-08-30,Felibite 500 g,7.557119786961238,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,Flu Cat,2.5344664745038745,lstm,Vitamin dan Obat
+2026-08-29,2026-08-30,Growpy,3.793172893968529,lstm,Makanan Anjing
+2026-08-29,2026-08-30,Growsy,5.577945838534951,lstm,Vitamin dan Obat
+2026-08-29,2026-08-30,Healthy Cat,5.405741250140866,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,"KF Beauty 1,5 kg",5.975471390938282,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,"KF Label Kitten 1,5 kg",4.298781603140235,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,KF Repack,4.301629142851472,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,Kalung Kutu,3.351331865946174,lstm,Aksesori
+2026-08-29,2026-08-30,Kalung Peri,3.595483377616525,lstm,Aksesori
+2026-08-29,2026-08-30,Lezato,3.8191466418104305,lstm,Lainnya
+2026-08-29,2026-08-30,Life Cat Kaleng,7.307902097960313,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-08-30,Life Cat Pouch,3.5643392521314494,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-08-30,Litter Box Kecil,4.316779726332069,lstm,Aksesori
+2026-08-29,2026-08-30,Litter Box Sedang,5.547746940455954,lstm,Aksesori
+2026-08-29,2026-08-30,Mainan Bulu Ayam,2.1805281143370734,lstm,Aksesori
+2026-08-29,2026-08-30,Marlotop Ungu,2.313976469038222,lstm,Lainnya
+2026-08-29,2026-08-30,Maxi,2.0096624119512105,lstm,Lainnya
+2026-08-29,2026-08-30,Me-O Creamy,9.007956143381449,lstm,Snack/Creamy Treat
+2026-08-29,2026-08-30,Me-O Creamy Bandit,7.9329136312286055,lstm,Snack/Creamy Treat
+2026-08-29,2026-08-30,Me-O Kaleng,6.864477574116098,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-08-30,"Me-O Kitten Persian 1,1 kg",3.421063538564444,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,Me-O Kitten Repack,3.849925014152964,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,"Me-O Persian Adult 1,1 kg",3.761648863996572,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,Me-O Persian Adult Repack,3.466182944437173,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,Me-O Pouch,4.1705974431802435,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-08-30,Me-O Pouch Kitten,3.796894091036545,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-08-30,Mpus,5.917905034972469,lstm,Lainnya
+2026-08-29,2026-08-30,Nutri Plus Gel Kecil,3.634563479865538,lstm,Vitamin dan Obat
+2026-08-29,2026-08-30,Obat Cacing,2.3364610473114253,lstm,Vitamin dan Obat
+2026-08-29,2026-08-30,Omega,2.0004209187784197,lstm,Vitamin dan Obat
+2026-08-29,2026-08-30,OriCat Adult,5.392719430587517,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,OriCat Kitten,4.525541700018314,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,Parfum,3.599699621255557,lstm,Perawatan
+2026-08-29,2026-08-30,Party Mix,1.8215872927527956,lstm,Snack/Creamy Treat
+2026-08-29,2026-08-30,Pasir 10L,6.196600746397456,lstm,Pasir Kucing
+2026-08-29,2026-08-30,Pasir 2 kg,3.6838358314678272,lstm,Pasir Kucing
+2026-08-29,2026-08-30,Pasir 25L,6.144288994368222,lstm,Pasir Kucing
+2026-08-29,2026-08-30,Pasir 25L Top,3.5232874034956296,lstm,Pasir Kucing
+2026-08-29,2026-08-30,Pasir 5L,5.582507715493083,lstm,Pasir Kucing
+2026-08-29,2026-08-30,"Pedigree 1,3 kg",5.364396818601608,lstm,Makanan Anjing
+2026-08-29,2026-08-30,Pet Silver,3.6773755400485864,lstm,Lainnya
+2026-08-29,2026-08-30,ProPlan Adult,3.4334693778722287,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,ProPlan Adult Repack,2.0514380880845784,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,ProPlan Kitten,3.155714980160236,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,Prodiet Kaleng,2.4497275345178844,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-08-30,Prodiet Pouch,1.8045292680925262,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-08-30,Royal Canin Gastro,3.6973165007009907,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,Royal Canin Kitten 2 kg,4.105200977028171,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,Royal Canin Kitten 400 g,7.479350483976457,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,Royal Canin Kitten Repack,3.5907614119339257,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,Sampo Besar,3.3942579616343975,lstm,Perawatan
+2026-08-29,2026-08-30,Sekop Pasir,5.346702026324908,lstm,Aksesori
+2026-08-29,2026-08-30,Single Plate,1.7906380239588022,lstm,Aksesori
+2026-08-29,2026-08-30,Smart Heart Creamy,3.774799578055064,lstm,Snack/Creamy Treat
+2026-08-29,2026-08-30,Smart Heart Kelinci,2.410027414033254,lstm,Lainnya
+2026-08-29,2026-08-30,Top Growth,1.7685958241036335,lstm,Vitamin dan Obat
+2026-08-29,2026-08-30,Universal,1.8211836384936702,lstm,Lainnya
+2026-08-29,2026-08-30,Vitaplus,1.8472766038944721,lstm,Vitamin dan Obat
+2026-08-29,2026-08-30,"Whiskas Adult 1,1 kg",6.267636286766158,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,"Whiskas Junior 1,1 kg",7.072767666074594,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,Whiskas Kaleng,3.8764151896452903,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-08-30,"Whiskas Kering 1,2 kg",6.037500071273367,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,Whiskas Kering 500 g,7.926894899844792,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-30,Whiskas Pouch,5.245932450117151,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-08-30,Yummy Kaleng,3.930925839052399,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-08-30,Yummy Pouch,3.6450460154668094,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-08-31,Bio Creamy,3.4637977796143757,lstm,Snack/Creamy Treat
+2026-08-29,2026-08-31,Bolt,1.306170872822861,lstm,Lainnya
+2026-08-29,2026-08-31,Bolt Dog,1.5156609970923065,lstm,Makanan Anjing
+2026-08-29,2026-08-31,Bolt Kitten,1.646850192860345,lstm,Lainnya
+2026-08-29,2026-08-31,Botol Dot,3.412491392252465,lstm,Aksesori
+2026-08-29,2026-08-31,Cat Choize Adult,8.2180899119316,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,Cat Choize Kitten,5.952792392108997,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,Cheeser,3.6322039701701803,lstm,Lainnya
+2026-08-29,2026-08-31,Clean Nest,3.3164731180914244,lstm,Pasir Kucing
+2026-08-29,2026-08-31,Dog Choize,1.649805472417295,lstm,Makanan Anjing
+2026-08-29,2026-08-31,Double Plate,1.7574517702247368,lstm,Aksesori
+2026-08-29,2026-08-31,Excel,4.567283624933859,lstm,Lainnya
+2026-08-29,2026-08-31,Felibite 500 g,6.629645318040292,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,Flu Cat,2.2102368606589438,lstm,Vitamin dan Obat
+2026-08-29,2026-08-31,Growpy,3.304631968879276,lstm,Makanan Anjing
+2026-08-29,2026-08-31,Growsy,4.893978729449272,lstm,Vitamin dan Obat
+2026-08-29,2026-08-31,Healthy Cat,4.674204956846714,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,"KF Beauty 1,5 kg",5.2187721979233626,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,"KF Label Kitten 1,5 kg",3.7584832530276775,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,KF Repack,3.773878655732453,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,Kalung Kutu,2.8966066214476363,lstm,Aksesori
+2026-08-29,2026-08-31,Kalung Peri,3.168495596172631,lstm,Aksesori
+2026-08-29,2026-08-31,Lezato,3.365058939144002,lstm,Lainnya
+2026-08-29,2026-08-31,Life Cat Kaleng,6.390066229860942,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-08-31,Life Cat Pouch,3.1208400790741977,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-08-31,Litter Box Kecil,3.787710542134603,lstm,Aksesori
+2026-08-29,2026-08-31,Litter Box Sedang,4.856284800083658,lstm,Aksesori
+2026-08-29,2026-08-31,Mainan Bulu Ayam,1.8731881813179851,lstm,Aksesori
+2026-08-29,2026-08-31,Marlotop Ungu,2.0346978397117392,lstm,Lainnya
+2026-08-29,2026-08-31,Maxi,1.7801126922648085,lstm,Lainnya
+2026-08-29,2026-08-31,Me-O Creamy,7.87711237971811,lstm,Snack/Creamy Treat
+2026-08-29,2026-08-31,Me-O Creamy Bandit,6.972537765129745,lstm,Snack/Creamy Treat
+2026-08-29,2026-08-31,Me-O Kaleng,5.977758908202509,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-08-31,"Me-O Kitten Persian 1,1 kg",2.94334808776474,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,Me-O Kitten Repack,3.3648373609285156,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,"Me-O Persian Adult 1,1 kg",3.327227185980307,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,Me-O Persian Adult Repack,3.031034336005403,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,Me-O Pouch,3.665505328520669,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-08-31,Me-O Pouch Kitten,3.297824647571405,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-08-31,Mpus,5.190980327127238,lstm,Lainnya
+2026-08-29,2026-08-31,Nutri Plus Gel Kecil,3.1849862023620807,lstm,Vitamin dan Obat
+2026-08-29,2026-08-31,Obat Cacing,2.0360075572707057,lstm,Vitamin dan Obat
+2026-08-29,2026-08-31,Omega,1.7396033057134748,lstm,Vitamin dan Obat
+2026-08-29,2026-08-31,OriCat Adult,4.739120475273682,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,OriCat Kitten,3.9398917409919108,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,Parfum,3.1342320247866313,lstm,Perawatan
+2026-08-29,2026-08-31,Party Mix,1.581932523879296,lstm,Snack/Creamy Treat
+2026-08-29,2026-08-31,Pasir 10L,5.406448561042787,lstm,Pasir Kucing
+2026-08-29,2026-08-31,Pasir 2 kg,3.2472639845348,lstm,Pasir Kucing
+2026-08-29,2026-08-31,Pasir 25L,5.382247729177634,lstm,Pasir Kucing
+2026-08-29,2026-08-31,Pasir 25L Top,3.0953702474002043,lstm,Pasir Kucing
+2026-08-29,2026-08-31,Pasir 5L,4.855227510452091,lstm,Pasir Kucing
+2026-08-29,2026-08-31,"Pedigree 1,3 kg",4.699138856800185,lstm,Makanan Anjing
+2026-08-29,2026-08-31,Pet Silver,3.238023561690066,lstm,Lainnya
+2026-08-29,2026-08-31,ProPlan Adult,2.9961505481706263,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,ProPlan Adult Repack,1.759623684744179,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,ProPlan Kitten,2.7241757726683615,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,Prodiet Kaleng,2.1448942613137034,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-08-31,Prodiet Pouch,1.5749153027273746,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-08-31,Royal Canin Gastro,3.2101254426821404,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,Royal Canin Kitten 2 kg,3.570088897761186,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,Royal Canin Kitten 400 g,6.544224892517971,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,Royal Canin Kitten Repack,3.1428586924549275,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,Sampo Besar,2.982405702997208,lstm,Perawatan
+2026-08-29,2026-08-31,Sekop Pasir,4.674584516555759,lstm,Aksesori
+2026-08-29,2026-08-31,Single Plate,1.562925263633198,lstm,Aksesori
+2026-08-29,2026-08-31,Smart Heart Creamy,3.3169027504854007,lstm,Snack/Creamy Treat
+2026-08-29,2026-08-31,Smart Heart Kelinci,2.1298147081782353,lstm,Lainnya
+2026-08-29,2026-08-31,Top Growth,1.5427370481785734,lstm,Vitamin dan Obat
+2026-08-29,2026-08-31,Universal,1.5583108591449855,lstm,Lainnya
+2026-08-29,2026-08-31,Vitaplus,1.6319880740714072,lstm,Vitamin dan Obat
+2026-08-29,2026-08-31,"Whiskas Adult 1,1 kg",5.500811957090059,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,"Whiskas Junior 1,1 kg",6.205275797466351,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,Whiskas Kaleng,3.419111872179329,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-08-31,"Whiskas Kering 1,2 kg",5.275981596628825,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,Whiskas Kering 500 g,6.917915464132468,lstm,Makanan Kering Kucing
+2026-08-29,2026-08-31,Whiskas Pouch,4.5881419589161085,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-08-31,Yummy Kaleng,3.434519568117645,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-08-31,Yummy Pouch,3.181755010846436,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-01,Bio Creamy,3.425049011533863,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-01,Bolt,1.2794129304828181,lstm,Lainnya
+2026-08-29,2026-09-01,Bolt Dog,1.5211880121736328,lstm,Makanan Anjing
+2026-08-29,2026-09-01,Bolt Kitten,1.6647839466706844,lstm,Lainnya
+2026-08-29,2026-09-01,Botol Dot,3.390459367533982,lstm,Aksesori
+2026-08-29,2026-09-01,Cat Choize Adult,8.22546074237534,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,Cat Choize Kitten,5.828358424527487,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,Cheeser,3.648989357773463,lstm,Lainnya
+2026-08-29,2026-09-01,Clean Nest,3.2959404622371395,lstm,Pasir Kucing
+2026-08-29,2026-09-01,Dog Choize,1.642607325259149,lstm,Makanan Anjing
+2026-08-29,2026-09-01,Double Plate,1.7590375195555221,lstm,Aksesori
+2026-08-29,2026-09-01,Excel,4.572830696600815,lstm,Lainnya
+2026-08-29,2026-09-01,Felibite 500 g,6.5522069521040125,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,Flu Cat,2.2033716304516195,lstm,Vitamin dan Obat
+2026-08-29,2026-09-01,Growpy,3.2976612069406177,lstm,Makanan Anjing
+2026-08-29,2026-09-01,Growsy,4.8341299239700835,lstm,Vitamin dan Obat
+2026-08-29,2026-09-01,Healthy Cat,4.718685027333498,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,"KF Beauty 1,5 kg",5.189634074596882,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,"KF Label Kitten 1,5 kg",3.73344750766325,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,KF Repack,3.7285700486449667,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,Kalung Kutu,2.9259903737696544,lstm,Aksesori
+2026-08-29,2026-09-01,Kalung Peri,3.112127132207394,lstm,Aksesori
+2026-08-29,2026-09-01,Lezato,3.305506453548405,lstm,Lainnya
+2026-08-29,2026-09-01,Life Cat Kaleng,6.340926253823518,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-01,Life Cat Pouch,3.091758773696125,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-01,Litter Box Kecil,3.7410661105348075,lstm,Aksesori
+2026-08-29,2026-09-01,Litter Box Sedang,4.812254100965341,lstm,Aksesori
+2026-08-29,2026-09-01,Mainan Bulu Ayam,1.9107015262450444,lstm,Aksesori
+2026-08-29,2026-09-01,Marlotop Ungu,2.003735532456789,lstm,Lainnya
+2026-08-29,2026-09-01,Maxi,1.7367109035482737,lstm,Lainnya
+2026-08-29,2026-09-01,Me-O Creamy,7.81588144787671,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-01,Me-O Creamy Bandit,6.870276477592607,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-01,Me-O Kaleng,5.969220781878948,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-01,"Me-O Kitten Persian 1,1 kg",2.9961292093003395,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,Me-O Kitten Repack,3.342600888044099,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,"Me-O Persian Adult 1,1 kg",3.249028123539216,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,Me-O Persian Adult Repack,3.0089846133548486,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,Me-O Pouch,3.6094969395342074,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-01,Me-O Pouch Kitten,3.3053292314720886,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-01,Mpus,5.130537324972047,lstm,Lainnya
+2026-08-29,2026-09-01,Nutri Plus Gel Kecil,3.1545039020185803,lstm,Vitamin dan Obat
+2026-08-29,2026-09-01,Obat Cacing,2.0309744790645246,lstm,Vitamin dan Obat
+2026-08-29,2026-09-01,Omega,1.7404946579084992,lstm,Vitamin dan Obat
+2026-08-29,2026-09-01,OriCat Adult,4.6736047778041625,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,OriCat Kitten,3.9381404183562534,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,Parfum,3.1293115618273153,lstm,Perawatan
+2026-08-29,2026-09-01,Party Mix,1.5858955305074385,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-01,Pasir 10L,5.3857209646566515,lstm,Pasir Kucing
+2026-08-29,2026-09-01,Pasir 2 kg,3.185230614282588,lstm,Pasir Kucing
+2026-08-29,2026-09-01,Pasir 25L,5.333550121530374,lstm,Pasir Kucing
+2026-08-29,2026-09-01,Pasir 25L Top,3.0512846869957646,lstm,Pasir Kucing
+2026-08-29,2026-09-01,Pasir 5L,4.857147471804201,lstm,Pasir Kucing
+2026-08-29,2026-09-01,"Pedigree 1,3 kg",4.654054276338928,lstm,Makanan Anjing
+2026-08-29,2026-09-01,Pet Silver,3.1807290677497058,lstm,Lainnya
+2026-08-29,2026-09-01,ProPlan Adult,2.9838611989418866,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,ProPlan Adult Repack,1.7991495839766858,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,ProPlan Kitten,2.7567650585508945,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,Prodiet Kaleng,2.1244607486830622,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-01,Prodiet Pouch,1.5683490139986738,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-01,Royal Canin Gastro,3.2190919455835822,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,Royal Canin Kitten 2 kg,3.5704958942793015,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,Royal Canin Kitten 400 g,6.492781359633175,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,Royal Canin Kitten Repack,3.114023201499747,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,Sampo Besar,2.939784314659834,lstm,Perawatan
+2026-08-29,2026-09-01,Sekop Pasir,4.642178807593458,lstm,Aksesori
+2026-08-29,2026-09-01,Single Plate,1.5596672526019746,lstm,Aksesori
+2026-08-29,2026-09-01,Smart Heart Creamy,3.2706798433588147,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-01,Smart Heart Kelinci,2.0828707675361966,lstm,Lainnya
+2026-08-29,2026-09-01,Top Growth,1.5381989040245148,lstm,Vitamin dan Obat
+2026-08-29,2026-09-01,Universal,1.6000891168770457,lstm,Lainnya
+2026-08-29,2026-09-01,Vitaplus,1.597121322779258,lstm,Vitamin dan Obat
+2026-08-29,2026-09-01,"Whiskas Adult 1,1 kg",5.429995167931503,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,"Whiskas Junior 1,1 kg",6.130558938459298,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,Whiskas Kaleng,3.350612034777085,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-01,"Whiskas Kering 1,2 kg",5.240725840159257,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,Whiskas Kering 500 g,6.885944448126018,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-01,Whiskas Pouch,4.553137975423635,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-01,Yummy Kaleng,3.4117723099974326,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-01,Yummy Pouch,3.1645894043912293,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-02,Bio Creamy,3.5697934092318087,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-02,Bolt,1.3421942064636747,lstm,Lainnya
+2026-08-29,2026-09-02,Bolt Dog,1.5663969561050533,lstm,Makanan Anjing
+2026-08-29,2026-09-02,Bolt Kitten,1.7023859994569155,lstm,Lainnya
+2026-08-29,2026-09-02,Botol Dot,3.517612201980988,lstm,Aksesori
+2026-08-29,2026-09-02,Cat Choize Adult,8.484295505532124,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,Cat Choize Kitten,6.12348363289551,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,Cheeser,3.7491368696319265,lstm,Lainnya
+2026-08-29,2026-09-02,Clean Nest,3.421283756656607,lstm,Pasir Kucing
+2026-08-29,2026-09-02,Dog Choize,1.69969039270705,lstm,Makanan Anjing
+2026-08-29,2026-09-02,Double Plate,1.8145530830447738,lstm,Aksesori
+2026-08-29,2026-09-02,Excel,4.715025406804741,lstm,Lainnya
+2026-08-29,2026-09-02,Felibite 500 g,6.828337645339171,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,Flu Cat,2.278977312079668,lstm,Vitamin dan Obat
+2026-08-29,2026-09-02,Growpy,3.410745528530525,lstm,Makanan Anjing
+2026-08-29,2026-09-02,Growsy,5.043939341308276,lstm,Vitamin dan Obat
+2026-08-29,2026-09-02,Healthy Cat,4.829542097291013,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,"KF Beauty 1,5 kg",5.374468379872501,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,"KF Label Kitten 1,5 kg",3.872358236211598,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,KF Repack,3.8886557368392816,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,Kalung Kutu,2.9926793051551384,lstm,Aksesori
+2026-08-29,2026-09-02,Kalung Peri,3.2597773248324398,lstm,Aksesori
+2026-08-29,2026-09-02,Lezato,3.461458852066557,lstm,Lainnya
+2026-08-29,2026-09-02,Life Cat Kaleng,6.587981174290379,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-02,Life Cat Pouch,3.2165963987963466,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-02,Litter Box Kecil,3.902976875425458,lstm,Aksesori
+2026-08-29,2026-09-02,Litter Box Sedang,5.0073478040448824,lstm,Aksesori
+2026-08-29,2026-09-02,Mainan Bulu Ayam,1.9392726878405744,lstm,Aksesori
+2026-08-29,2026-09-02,Marlotop Ungu,2.0940899423777926,lstm,Lainnya
+2026-08-29,2026-09-02,Maxi,1.8300950845650037,lstm,Lainnya
+2026-08-29,2026-09-02,Me-O Creamy,8.113729205413215,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-02,Me-O Creamy Bandit,7.179307475366473,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-02,Me-O Kaleng,6.165438848864416,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-02,"Me-O Kitten Persian 1,1 kg",3.0421142547985913,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,Me-O Kitten Repack,3.470470839263161,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,"Me-O Persian Adult 1,1 kg",3.4212826947185335,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,Me-O Persian Adult Repack,3.119015799392151,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,Me-O Pouch,3.773822123339176,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-02,Me-O Pouch Kitten,3.4033736776278616,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-02,Mpus,5.347174426310168,lstm,Lainnya
+2026-08-29,2026-09-02,Nutri Plus Gel Kecil,3.282917831814541,lstm,Vitamin dan Obat
+2026-08-29,2026-09-02,Obat Cacing,2.1011846057577137,lstm,Vitamin dan Obat
+2026-08-29,2026-09-02,Omega,1.7965466347348094,lstm,Vitamin dan Obat
+2026-08-29,2026-09-02,OriCat Adult,4.8804280773734385,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,OriCat Kitten,4.060314159588622,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,Parfum,3.235471845847481,lstm,Perawatan
+2026-08-29,2026-09-02,Party Mix,1.6342242747970686,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-02,Pasir 10L,5.57328202317365,lstm,Pasir Kucing
+2026-08-29,2026-09-02,Pasir 2 kg,3.34189838351361,lstm,Pasir Kucing
+2026-08-29,2026-09-02,Pasir 25L,5.545868654796706,lstm,Pasir Kucing
+2026-08-29,2026-09-02,Pasir 25L Top,3.188115525476416,lstm,Pasir Kucing
+2026-08-29,2026-09-02,Pasir 5L,5.009094964156568,lstm,Pasir Kucing
+2026-08-29,2026-09-02,"Pedigree 1,3 kg",4.8395195622989595,lstm,Makanan Anjing
+2026-08-29,2026-09-02,Pet Silver,3.330737683388432,lstm,Lainnya
+2026-08-29,2026-09-02,ProPlan Adult,3.0894283902643327,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,ProPlan Adult Repack,1.822157680383384,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,ProPlan Kitten,2.816669523425281,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,Prodiet Kaleng,2.209809341735171,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-02,Prodiet Pouch,1.6226279132345582,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-02,Royal Canin Gastro,3.3153903986846607,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,Royal Canin Kitten 2 kg,3.684949812876046,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,Royal Canin Kitten 400 g,6.747282804886116,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,Royal Canin Kitten Repack,3.2383733796566925,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,Sampo Besar,3.0723319758009913,lstm,Perawatan
+2026-08-29,2026-09-02,Sekop Pasir,4.816723283998708,lstm,Aksesori
+2026-08-29,2026-09-02,Single Plate,1.608101503214591,lstm,Aksesori
+2026-08-29,2026-09-02,Smart Heart Creamy,3.415353184133689,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-02,Smart Heart Kelinci,2.1893401686447063,lstm,Lainnya
+2026-08-29,2026-09-02,Top Growth,1.589675908389833,lstm,Vitamin dan Obat
+2026-08-29,2026-09-02,Universal,1.6133086824708711,lstm,Lainnya
+2026-08-29,2026-09-02,Vitaplus,1.6772151122524341,lstm,Vitamin dan Obat
+2026-08-29,2026-09-02,"Whiskas Adult 1,1 kg",5.6666876203272345,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,"Whiskas Junior 1,1 kg",6.384576336029006,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,Whiskas Kaleng,3.51839856264321,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-02,"Whiskas Kering 1,2 kg",5.438202064624727,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,Whiskas Kering 500 g,7.1328856568775905,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-02,Whiskas Pouch,4.730576509484755,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-02,Yummy Kaleng,3.540567546145128,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-02,Yummy Pouch,3.2812378336086274,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-03,Bio Creamy,3.286476448738012,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-03,Bolt,1.235313732348144,lstm,Lainnya
+2026-08-29,2026-09-03,Bolt Dog,1.4464207245613534,lstm,Makanan Anjing
+2026-08-29,2026-09-03,Bolt Kitten,1.5777840605652398,lstm,Lainnya
+2026-08-29,2026-09-03,Botol Dot,3.2530842448792723,lstm,Aksesori
+2026-08-29,2026-09-03,Cat Choize Adult,7.848854346556981,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,Cat Choize Kitten,5.6157131758791605,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,Cheeser,3.47264134080712,lstm,Lainnya
+2026-08-29,2026-09-03,Clean Nest,3.150263976979554,lstm,Pasir Kucing
+2026-08-29,2026-09-03,Dog Choize,1.5728984688320955,lstm,Makanan Anjing
+2026-08-29,2026-09-03,Double Plate,1.6771776634854012,lstm,Aksesori
+2026-08-29,2026-09-03,Excel,4.3629369371855455,lstm,Lainnya
+2026-08-29,2026-09-03,Felibite 500 g,6.292020092430453,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,Flu Cat,2.1072755438919066,lstm,Vitamin dan Obat
+2026-08-29,2026-09-03,Growpy,3.1502858602292805,lstm,Makanan Anjing
+2026-08-29,2026-09-03,Growsy,4.638443416815301,lstm,Vitamin dan Obat
+2026-08-29,2026-09-03,Healthy Cat,4.480131445351144,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,"KF Beauty 1,5 kg",4.977865289717436,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,"KF Label Kitten 1,5 kg",3.5775956922934653,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,KF Repack,3.5789079121940603,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,Kalung Kutu,2.7770892762682173,lstm,Aksesori
+2026-08-29,2026-09-03,Kalung Peri,2.996442777513564,lstm,Aksesori
+2026-08-29,2026-09-03,Lezato,3.1848561268505784,lstm,Lainnya
+2026-08-29,2026-09-03,Life Cat Kaleng,6.081255994461079,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-03,Life Cat Pouch,2.9658983676713375,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-03,Litter Box Kecil,3.5917322766664626,lstm,Aksesori
+2026-08-29,2026-09-03,Litter Box Sedang,4.611878972292841,lstm,Aksesori
+2026-08-29,2026-09-03,Mainan Bulu Ayam,1.7992405758139889,lstm,Aksesori
+2026-08-29,2026-09-03,Marlotop Ungu,1.9292729470652212,lstm,Lainnya
+2026-08-29,2026-09-03,Maxi,1.6716362422887285,lstm,Lainnya
+2026-08-29,2026-09-03,Me-O Creamy,7.508410426552486,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-03,Me-O Creamy Bandit,6.608228927184403,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-03,Me-O Kaleng,5.708246960799774,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-03,"Me-O Kitten Persian 1,1 kg",2.828260924114466,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,Me-O Kitten Repack,3.198815262191872,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,"Me-O Persian Adult 1,1 kg",3.13793735583065,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,Me-O Persian Adult Repack,2.8907231564615303,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,Me-O Pouch,3.4792277594409255,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-03,Me-O Pouch Kitten,3.1542985217464037,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-03,Mpus,4.926578012116326,lstm,Lainnya
+2026-08-29,2026-09-03,Nutri Plus Gel Kecil,3.0182685257787907,lstm,Vitamin dan Obat
+2026-08-29,2026-09-03,Obat Cacing,1.9406193973954322,lstm,Vitamin dan Obat
+2026-08-29,2026-09-03,Omega,1.6600135369562505,lstm,Vitamin dan Obat
+2026-08-29,2026-09-03,OriCat Adult,4.486631915262401,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,OriCat Kitten,3.7636956852607466,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,Parfum,2.9897820919290714,lstm,Perawatan
+2026-08-29,2026-09-03,Party Mix,1.5108350166127085,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-03,Pasir 10L,5.154547372537316,lstm,Pasir Kucing
+2026-08-29,2026-09-03,Pasir 2 kg,3.0712980652146142,lstm,Pasir Kucing
+2026-08-29,2026-09-03,Pasir 25L,5.1088376597564285,lstm,Pasir Kucing
+2026-08-29,2026-09-03,Pasir 25L Top,2.9340182131524086,lstm,Pasir Kucing
+2026-08-29,2026-09-03,Pasir 5L,4.640286073977649,lstm,Pasir Kucing
+2026-08-29,2026-09-03,"Pedigree 1,3 kg",4.468419104523096,lstm,Makanan Anjing
+2026-08-29,2026-09-03,Pet Silver,3.071438895310323,lstm,Lainnya
+2026-08-29,2026-09-03,ProPlan Adult,2.853948124979556,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,ProPlan Adult Repack,1.6914061805785296,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,ProPlan Kitten,2.6132478844093683,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,Prodiet Kaleng,2.0406077375103835,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-03,Prodiet Pouch,1.5019613304820323,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-03,Royal Canin Gastro,3.0690274761886798,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,Royal Canin Kitten 2 kg,3.4118411302045386,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,Royal Canin Kitten 400 g,6.21483323439116,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,Royal Canin Kitten Repack,2.991765825187862,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,Sampo Besar,2.8240163798951508,lstm,Perawatan
+2026-08-29,2026-09-03,Sekop Pasir,4.450626293289151,lstm,Aksesori
+2026-08-29,2026-09-03,Single Plate,1.4876769992137417,lstm,Aksesori
+2026-08-29,2026-09-03,Smart Heart Creamy,3.1434319991723103,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-03,Smart Heart Kelinci,2.01228577533659,lstm,Lainnya
+2026-08-29,2026-09-03,Top Growth,1.470979082036601,lstm,Vitamin dan Obat
+2026-08-29,2026-09-03,Universal,1.5006854615351093,lstm,Lainnya
+2026-08-29,2026-09-03,Vitaplus,1.5422213390170931,lstm,Vitamin dan Obat
+2026-08-29,2026-09-03,"Whiskas Adult 1,1 kg",5.219566195653094,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,"Whiskas Junior 1,1 kg",5.899889738854673,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,Whiskas Kaleng,3.2310892535606226,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-03,"Whiskas Kering 1,2 kg",5.027073675082187,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,Whiskas Kering 500 g,6.594720384909372,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-03,Whiskas Pouch,4.362153343844037,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-03,Yummy Kaleng,3.272415021861149,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-03,Yummy Pouch,3.0340190723516343,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-04,Bio Creamy,3.369993046430323,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-04,Bolt,1.2601780800743831,lstm,Lainnya
+2026-08-29,2026-09-04,Bolt Dog,1.497572601077179,lstm,Makanan Anjing
+2026-08-29,2026-09-04,Bolt Kitten,1.6403932179903784,lstm,Lainnya
+2026-08-29,2026-09-04,Botol Dot,3.350239080996427,lstm,Aksesori
+2026-08-29,2026-09-04,Cat Choize Adult,8.111972697352302,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,Cat Choize Kitten,5.7183100523079835,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,Cheeser,3.597607527902862,lstm,Lainnya
+2026-08-29,2026-09-04,Clean Nest,3.237563031942348,lstm,Pasir Kucing
+2026-08-29,2026-09-04,Dog Choize,1.6210839643514354,lstm,Makanan Anjing
+2026-08-29,2026-09-04,Double Plate,1.7329067600694694,lstm,Aksesori
+2026-08-29,2026-09-04,Excel,4.512499331392109,lstm,Lainnya
+2026-08-29,2026-09-04,Felibite 500 g,6.448570218991915,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,Flu Cat,2.172626015429914,lstm,Vitamin dan Obat
+2026-08-29,2026-09-04,Growpy,3.2502907267947196,lstm,Makanan Anjing
+2026-08-29,2026-09-04,Growsy,4.752220926361561,lstm,Vitamin dan Obat
+2026-08-29,2026-09-04,Healthy Cat,4.657135494448424,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,"KF Beauty 1,5 kg",5.130933949435533,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,"KF Label Kitten 1,5 kg",3.6796508746923804,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,KF Repack,3.666970555396663,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,Kalung Kutu,2.8889401900818283,lstm,Aksesori
+2026-08-29,2026-09-04,Kalung Peri,3.0580749531456832,lstm,Aksesori
+2026-08-29,2026-09-04,Lezato,3.252677977842013,lstm,Lainnya
+2026-08-29,2026-09-04,Life Cat Kaleng,6.254052202612937,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-04,Life Cat Pouch,3.0450890957377426,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-04,Litter Box Kecil,3.6806609695563317,lstm,Aksesori
+2026-08-29,2026-09-04,Litter Box Sedang,4.735959981242101,lstm,Aksesori
+2026-08-29,2026-09-04,Mainan Bulu Ayam,1.8820898480409451,lstm,Aksesori
+2026-08-29,2026-09-04,Marlotop Ungu,1.9740446207023001,lstm,Lainnya
+2026-08-29,2026-09-04,Maxi,1.6974323247909744,lstm,Lainnya
+2026-08-29,2026-09-04,Me-O Creamy,7.72590912633809,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-04,Me-O Creamy Bandit,6.761114568618456,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-04,Me-O Kaleng,5.894246420421448,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-04,"Me-O Kitten Persian 1,1 kg",2.957425088013411,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,Me-O Kitten Repack,3.289795301902473,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,"Me-O Persian Adult 1,1 kg",3.1931702642274633,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,Me-O Persian Adult Repack,2.9771206166482505,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,Me-O Pouch,3.5632580862346956,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-04,Me-O Pouch Kitten,3.2661539892807077,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-04,Mpus,5.049299042455058,lstm,Lainnya
+2026-08-29,2026-09-04,Nutri Plus Gel Kecil,3.092918217428234,lstm,Vitamin dan Obat
+2026-08-29,2026-09-04,Obat Cacing,2.001265548968554,lstm,Vitamin dan Obat
+2026-08-29,2026-09-04,Omega,1.715496885155499,lstm,Vitamin dan Obat
+2026-08-29,2026-09-04,OriCat Adult,4.588351415318648,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,OriCat Kitten,3.8903825747155882,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,Parfum,3.0880844097533227,lstm,Perawatan
+2026-08-29,2026-09-04,Party Mix,1.5641113441425627,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-04,Pasir 10L,5.3123082511306805,lstm,Pasir Kucing
+2026-08-29,2026-09-04,Pasir 2 kg,3.1349085748503804,lstm,Pasir Kucing
+2026-08-29,2026-09-04,Pasir 25L,5.240459067032152,lstm,Pasir Kucing
+2026-08-29,2026-09-04,Pasir 25L Top,3.0038723479124507,lstm,Pasir Kucing
+2026-08-29,2026-09-04,Pasir 5L,4.797442023867547,lstm,Pasir Kucing
+2026-08-29,2026-09-04,"Pedigree 1,3 kg",4.587199127341237,lstm,Makanan Anjing
+2026-08-29,2026-09-04,Pet Silver,3.1407425062302154,lstm,Lainnya
+2026-08-29,2026-09-04,ProPlan Adult,2.9415556084936263,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,ProPlan Adult Repack,1.772141763460934,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,ProPlan Kitten,2.7207721138198973,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,Prodiet Kaleng,2.0967099817760855,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-04,Prodiet Pouch,1.5490829532942836,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-04,Royal Canin Gastro,3.17685111862733,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,Royal Canin Kitten 2 kg,3.527723208261788,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,Royal Canin Kitten 400 g,6.382064981528303,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,Royal Canin Kitten Repack,3.0747331771361566,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,Sampo Besar,2.8903513648516537,lstm,Perawatan
+2026-08-29,2026-09-04,Sekop Pasir,4.577875014717692,lstm,Aksesori
+2026-08-29,2026-09-04,Single Plate,1.5367800726194711,lstm,Aksesori
+2026-08-29,2026-09-04,Smart Heart Creamy,3.216007566040377,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-04,Smart Heart Kelinci,2.049681508398619,lstm,Lainnya
+2026-08-29,2026-09-04,Top Growth,1.5167913833025561,lstm,Vitamin dan Obat
+2026-08-29,2026-09-04,Universal,1.5776721743723021,lstm,Lainnya
+2026-08-29,2026-09-04,Vitaplus,1.5729394058615167,lstm,Vitamin dan Obat
+2026-08-29,2026-09-04,"Whiskas Adult 1,1 kg",5.34847977492404,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,"Whiskas Junior 1,1 kg",6.055542847532432,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,Whiskas Kaleng,3.2983020931902725,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-04,"Whiskas Kering 1,2 kg",5.174344985489666,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,Whiskas Kering 500 g,6.7979280649503675,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-04,Whiskas Pouch,4.482835157443577,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-04,Yummy Kaleng,3.3692562254486416,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-04,Yummy Pouch,3.1257650787472726,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-05,Bio Creamy,3.9311145693533818,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-05,Bolt,1.4817905943937169,lstm,Lainnya
+2026-08-29,2026-09-05,Bolt Dog,1.7304609098784525,lstm,Makanan Anjing
+2026-08-29,2026-09-05,Bolt Kitten,1.889716565405382,lstm,Lainnya
+2026-08-29,2026-09-05,Botol Dot,3.8953175752841895,lstm,Aksesori
+2026-08-29,2026-09-05,Cat Choize Adult,9.393084630544145,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,Cat Choize Kitten,6.716349676725428,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,Cheeser,4.16121694717296,lstm,Lainnya
+2026-08-29,2026-09-05,Clean Nest,3.766611077602665,lstm,Pasir Kucing
+2026-08-29,2026-09-05,Dog Choize,1.885805661659042,lstm,Makanan Anjing
+2026-08-29,2026-09-05,Double Plate,2.0069810490114026,lstm,Aksesori
+2026-08-29,2026-09-05,Excel,5.223763532602032,lstm,Lainnya
+2026-08-29,2026-09-05,Felibite 500 g,7.531211007008036,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,Flu Cat,2.5237004643069505,lstm,Vitamin dan Obat
+2026-08-29,2026-09-05,Growpy,3.7697441397111153,lstm,Makanan Anjing
+2026-08-29,2026-09-05,Growsy,5.54638843111686,lstm,Vitamin dan Obat
+2026-08-29,2026-09-05,Healthy Cat,5.366613518886845,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,"KF Beauty 1,5 kg",5.969615114315033,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,"KF Label Kitten 1,5 kg",4.285667707699299,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,KF Repack,4.281101446169549,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,Kalung Kutu,3.328049039084501,lstm,Aksesori
+2026-08-29,2026-09-05,Kalung Peri,3.5863296271973852,lstm,Aksesori
+2026-08-29,2026-09-05,Lezato,3.8146868143557047,lstm,Lainnya
+2026-08-29,2026-09-05,Life Cat Kaleng,7.278234465630968,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-05,Life Cat Pouch,3.5487745830456285,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-05,Litter Box Kecil,4.29641078734076,lstm,Aksesori
+2026-08-29,2026-09-05,Litter Box Sedang,5.51639536778621,lstm,Aksesori
+2026-08-29,2026-09-05,Mainan Bulu Ayam,2.1561359172620906,lstm,Aksesori
+2026-08-29,2026-09-05,Marlotop Ungu,2.310387928611438,lstm,Lainnya
+2026-08-29,2026-09-05,Maxi,1.9985680606045855,lstm,Lainnya
+2026-08-29,2026-09-05,Me-O Creamy,8.995400224750291,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-05,Me-O Creamy Bandit,7.907136653220773,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-05,Me-O Kaleng,6.836321406982276,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-05,"Me-O Kitten Persian 1,1 kg",3.3928492658314706,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,Me-O Kitten Repack,3.8266632814751467,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,"Me-O Persian Adult 1,1 kg",3.754562126561894,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,Me-O Persian Adult Repack,3.4675338258515995,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,Me-O Pouch,4.16489815678676,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-05,Me-O Pouch Kitten,3.778961280130042,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-05,Mpus,5.895568849744399,lstm,Lainnya
+2026-08-29,2026-09-05,Nutri Plus Gel Kecil,3.6084997752054404,lstm,Vitamin dan Obat
+2026-08-29,2026-09-05,Obat Cacing,2.3220767826683524,lstm,Vitamin dan Obat
+2026-08-29,2026-09-05,Omega,1.9859341925524472,lstm,Vitamin dan Obat
+2026-08-29,2026-09-05,OriCat Adult,5.366633783478697,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,OriCat Kitten,4.513759803362052,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,Parfum,3.578441689669887,lstm,Perawatan
+2026-08-29,2026-09-05,Party Mix,1.808239590027054,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-05,Pasir 10L,6.173789007671675,lstm,Pasir Kucing
+2026-08-29,2026-09-05,Pasir 2 kg,3.6746716781065465,lstm,Pasir Kucing
+2026-08-29,2026-09-05,Pasir 25L,6.113226798971163,lstm,Pasir Kucing
+2026-08-29,2026-09-05,Pasir 25L Top,3.5103907900733553,lstm,Pasir Kucing
+2026-08-29,2026-09-05,Pasir 5L,5.558139770289182,lstm,Pasir Kucing
+2026-08-29,2026-09-05,"Pedigree 1,3 kg",5.351631936904947,lstm,Makanan Anjing
+2026-08-29,2026-09-05,Pet Silver,3.678691184496893,lstm,Lainnya
+2026-08-29,2026-09-05,ProPlan Adult,3.4175843176828624,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,ProPlan Adult Repack,2.0274816455175877,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,ProPlan Kitten,3.1294581833292248,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,Prodiet Kaleng,2.4435332845766413,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-05,Prodiet Pouch,1.8008653220058943,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-05,Royal Canin Gastro,3.673360491432336,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,Royal Canin Kitten 2 kg,4.0846726868208645,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,Royal Canin Kitten 400 g,7.433695627905422,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,Royal Canin Kitten Repack,3.581647223155724,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,Sampo Besar,3.377510600590825,lstm,Perawatan
+2026-08-29,2026-09-05,Sekop Pasir,5.3304470522070595,lstm,Aksesori
+2026-08-29,2026-09-05,Single Plate,1.7887455594646533,lstm,Aksesori
+2026-08-29,2026-09-05,Smart Heart Creamy,3.761750071011504,lstm,Snack/Creamy Treat
+2026-08-29,2026-09-05,Smart Heart Kelinci,2.409790237769829,lstm,Lainnya
+2026-08-29,2026-09-05,Top Growth,1.7635746065231959,lstm,Vitamin dan Obat
+2026-08-29,2026-09-05,Universal,1.7997426404955252,lstm,Lainnya
+2026-08-29,2026-09-05,Vitaplus,1.8495320450060369,lstm,Vitamin dan Obat
+2026-08-29,2026-09-05,"Whiskas Adult 1,1 kg",6.244979871117512,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,"Whiskas Junior 1,1 kg",7.076271189223462,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,Whiskas Kaleng,3.8667781568726696,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-05,"Whiskas Kering 1,2 kg",6.018291223256787,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,Whiskas Kering 500 g,7.898364239909212,lstm,Makanan Kering Kucing
+2026-08-29,2026-09-05,Whiskas Pouch,5.218428302125892,lstm,Makanan Basah Kucing (Pouch)
+2026-08-29,2026-09-05,Yummy Kaleng,3.9181754217836193,lstm,Makanan Basah Kucing (Kaleng)
+2026-08-29,2026-09-05,Yummy Pouch,3.631641224817991,lstm,Makanan Basah Kucing (Pouch)

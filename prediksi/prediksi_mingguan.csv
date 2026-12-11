@@ -1,0 +1,80 @@
+nama,kategori,prediksi_7hari,bawah,atas,model,data_sampai
+Cat Choize Adult,Makanan Kering Kucing,59.7,46,73,lstm,2026-08-29
+Me-O Creamy,Snack/Creamy Treat,57.0,44,70,lstm,2026-08-29
+Me-O Creamy Bandit,Snack/Creamy Treat,50.2,38,63,lstm,2026-08-29
+Whiskas Kering 500 g,Makanan Kering Kucing,50.2,38,63,lstm,2026-08-29
+Felibite 500 g,Makanan Kering Kucing,47.8,36,60,lstm,2026-08-29
+Royal Canin Kitten 400 g,Makanan Kering Kucing,47.3,35,60,lstm,2026-08-29
+Life Cat Kaleng,Makanan Basah Kucing (Kaleng),46.2,34,58,lstm,2026-08-29
+"Whiskas Junior 1,1 kg",Makanan Kering Kucing,44.8,33,57,lstm,2026-08-29
+Me-O Kaleng,Makanan Basah Kucing (Kaleng),43.4,32,55,lstm,2026-08-29
+Cat Choize Kitten,Makanan Kering Kucing,42.7,31,54,lstm,2026-08-29
+"Whiskas Adult 1,1 kg",Makanan Kering Kucing,39.7,28,51,lstm,2026-08-29
+Pasir 10L,Pasir Kucing,39.2,28,50,lstm,2026-08-29
+Pasir 25L,Pasir Kucing,38.9,28,50,lstm,2026-08-29
+"Whiskas Kering 1,2 kg",Makanan Kering Kucing,38.2,27,49,lstm,2026-08-29
+"KF Beauty 1,5 kg",Makanan Kering Kucing,37.8,27,49,lstm,2026-08-29
+Mpus,Lainnya,37.5,27,48,lstm,2026-08-29
+Pasir 5L,Pasir Kucing,35.3,25,46,lstm,2026-08-29
+Growsy,Vitamin dan Obat,35.3,25,46,lstm,2026-08-29
+Litter Box Sedang,Aksesori,35.1,24,46,lstm,2026-08-29
+OriCat Adult,Makanan Kering Kucing,34.1,24,45,lstm,2026-08-29
+Healthy Cat,Makanan Kering Kucing,34.1,24,45,lstm,2026-08-29
+"Pedigree 1,3 kg",Makanan Anjing,34.0,24,44,lstm,2026-08-29
+Sekop Pasir,Aksesori,33.8,23,44,lstm,2026-08-29
+Whiskas Pouch,Makanan Basah Kucing (Pouch),33.2,23,43,lstm,2026-08-29
+Excel,Lainnya,33.2,23,44,lstm,2026-08-29
+OriCat Kitten,Makanan Kering Kucing,28.6,19,38,lstm,2026-08-29
+Litter Box Kecil,Aksesori,27.3,18,37,lstm,2026-08-29
+"KF Label Kitten 1,5 kg",Makanan Kering Kucing,27.2,18,37,lstm,2026-08-29
+KF Repack,Makanan Kering Kucing,27.2,18,37,lstm,2026-08-29
+Cheeser,Lainnya,26.4,17,36,lstm,2026-08-29
+Me-O Pouch,Makanan Basah Kucing (Pouch),26.4,17,36,lstm,2026-08-29
+Royal Canin Kitten 2 kg,Makanan Kering Kucing,26.0,17,35,lstm,2026-08-29
+Bio Creamy,Snack/Creamy Treat,25.0,16,34,lstm,2026-08-29
+Yummy Kaleng,Makanan Basah Kucing (Kaleng),24.9,16,34,lstm,2026-08-29
+Botol Dot,Aksesori,24.7,16,34,lstm,2026-08-29
+Whiskas Kaleng,Makanan Basah Kucing (Kaleng),24.6,16,34,lstm,2026-08-29
+Me-O Kitten Repack,Makanan Kering Kucing,24.3,15,33,lstm,2026-08-29
+Lezato,Lainnya,24.2,15,33,lstm,2026-08-29
+Growpy,Makanan Anjing,24.0,15,33,lstm,2026-08-29
+Clean Nest,Pasir Kucing,24.0,15,33,lstm,2026-08-29
+Me-O Pouch Kitten,Makanan Basah Kucing (Pouch),24.0,15,33,lstm,2026-08-29
+Smart Heart Creamy,Snack/Creamy Treat,23.9,15,33,lstm,2026-08-29
+"Me-O Persian Adult 1,1 kg",Makanan Kering Kucing,23.8,15,33,lstm,2026-08-29
+Royal Canin Gastro,Makanan Kering Kucing,23.4,15,32,lstm,2026-08-29
+Pet Silver,Lainnya,23.3,15,32,lstm,2026-08-29
+Pasir 2 kg,Pasir Kucing,23.3,15,32,lstm,2026-08-29
+Yummy Pouch,Makanan Basah Kucing (Pouch),23.1,14,32,lstm,2026-08-29
+Nutri Plus Gel Kecil,Vitamin dan Obat,23.0,14,32,lstm,2026-08-29
+Parfum,Perawatan,22.8,14,31,lstm,2026-08-29
+Kalung Peri,Aksesori,22.8,14,31,lstm,2026-08-29
+Royal Canin Kitten Repack,Makanan Kering Kucing,22.7,14,31,lstm,2026-08-29
+Life Cat Pouch,Makanan Basah Kucing (Pouch),22.6,14,31,lstm,2026-08-29
+Pasir 25L Top,Pasir Kucing,22.3,14,31,lstm,2026-08-29
+Me-O Persian Adult Repack,Makanan Kering Kucing,22.0,13,30,lstm,2026-08-29
+ProPlan Adult,Makanan Kering Kucing,21.7,13,30,lstm,2026-08-29
+"Me-O Kitten Persian 1,1 kg",Makanan Kering Kucing,21.6,13,30,lstm,2026-08-29
+Sampo Besar,Perawatan,21.5,13,30,lstm,2026-08-29
+Kalung Kutu,Aksesori,21.2,13,29,lstm,2026-08-29
+ProPlan Kitten,Makanan Kering Kucing,19.9,12,28,lstm,2026-08-29
+Flu Cat,Vitamin dan Obat,16.0,9,23,lstm,2026-08-29
+Prodiet Kaleng,Makanan Basah Kucing (Kaleng),15.5,8,23,lstm,2026-08-29
+Smart Heart Kelinci,Lainnya,15.3,8,22,lstm,2026-08-29
+Obat Cacing,Vitamin dan Obat,14.8,8,22,lstm,2026-08-29
+Marlotop Ungu,Lainnya,14.7,8,22,lstm,2026-08-29
+Mainan Bulu Ayam,Aksesori,13.7,7,21,lstm,2026-08-29
+ProPlan Adult Repack,Makanan Kering Kucing,12.9,6,20,lstm,2026-08-29
+Double Plate,Aksesori,12.8,6,19,lstm,2026-08-29
+Maxi,Lainnya,12.7,6,19,lstm,2026-08-29
+Omega,Vitamin dan Obat,12.6,6,19,lstm,2026-08-29
+Dog Choize,Makanan Anjing,12.0,6,18,lstm,2026-08-29
+Bolt Kitten,Lainnya,12.0,6,18,lstm,2026-08-29
+Vitaplus,Vitamin dan Obat,11.7,5,18,lstm,2026-08-29
+Party Mix,Snack/Creamy Treat,11.5,5,18,lstm,2026-08-29
+Universal,Lainnya,11.5,5,18,lstm,2026-08-29
+Prodiet Pouch,Makanan Basah Kucing (Pouch),11.4,5,18,lstm,2026-08-29
+Single Plate,Aksesori,11.3,5,18,lstm,2026-08-29
+Top Growth,Vitamin dan Obat,11.2,5,17,lstm,2026-08-29
+Bolt Dog,Makanan Anjing,11.0,5,17,lstm,2026-08-29
+Bolt,Lainnya,9.4,4,15,lstm,2026-08-29

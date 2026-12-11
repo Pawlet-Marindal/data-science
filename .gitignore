@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Data primer dan dokumen internal tim, tidak di-push
+*.xlsx
