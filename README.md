@@ -4,7 +4,7 @@ Bagian Data Science dari **Pawlet**, aplikasi pencatatan penjualan untuk Marinda
 
 Isi repo ini:
 - **Analisis data penjualan**: pengolahan data, jawaban pertanyaan bisnis, temuan, rekomendasi, dan pemeriksaan ketepatan (`Pawlet_Analisis_Data.ipynb`).
-- **Dasbor interaktif Streamlit** untuk memantau penjualan, produk, stok, dan prediksi (`app.py`).
+- **Dasbor interaktif Streamlit** untuk memantau penjualan, produk, stok, dan prediksi (`app.py`). Versi online: https://pawlet-dasbor.streamlit.app
 - **Prediksi penjualan 7 hari ke depan**: perbandingan model sederhana dengan LSTM, serta skrip latih ulang berkala (`Pawlet_Prediksi_Penjualan.ipynb`, `prediksi.py`, `latih_ulang.py`).
 - **Data siap pakai** untuk tim Full-stack dan AI, beserta penjelasan kolomnya.
 
@@ -107,6 +107,12 @@ Notebook bagian 7 menjalankan 8 cek otomatis, dan semuanya LULUS. Di antaranya: 
 Harga modal dan harga jual per produk sudah dikonfirmasi pemilik toko. Label `asumsi` di kolom `sumberHarga` hanya menandai bahwa harga itu awalnya diperkirakan tim. Waktu tunggu pesanan 3 hari, yang dipakai untuk menghitung stok minimum, juga sudah dikonfirmasi.
 
 ## Dasbor (Streamlit)
+
+Versi online: **https://pawlet-dasbor.streamlit.app**
+
+> Dasbor di-hosting gratis di Streamlit Community Cloud. Jika muncul halaman "app is asleep", klik **Yes, get this app back up!** dan tunggu sekitar 1 menit.
+
+Menjalankan di komputer sendiri:
 
 ```bash
 uv pip install --python .venv/Scripts/python.exe -r requirements.txt

@@ -24,7 +24,9 @@ TINTA = "#191919"
 TINTA_2 = "#666666"
 GRID = "#e7e7e7"
 
-st.set_page_config(page_title="Dasbor Pawlet", page_icon="🐾", layout="wide")
+LOGO = Path(__file__).parent / "assets" / "logo.png"
+st.set_page_config(page_title="Dasbor Pawlet", page_icon=str(LOGO), layout="wide")
+st.logo(str(LOGO), size="large")
 
 
 # ---------------------------------------------------------------------------
@@ -194,7 +196,7 @@ def tampil(fig: go.Figure):
 # ---------------------------------------------------------------------------
 # Sidebar: sumber data
 # ---------------------------------------------------------------------------
-st.sidebar.title("🐾 Pawlet")
+st.sidebar.title("Pawlet")
 st.sidebar.caption("Dasbor penjualan Marindal Petshop")
 sumber = st.sidebar.radio("Sumber data", ["Data bawaan (simulasi)", "Unggah file"])
 

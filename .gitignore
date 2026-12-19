@@ -5,3 +5,7 @@ __pycache__/
 
 # Data primer dan dokumen internal tim, tidak di-push
 *.xlsx
+*.pdf
+*.pptx
+Capstone Akhir/
+desktop.ini
