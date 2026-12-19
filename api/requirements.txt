@@ -1,0 +1,4 @@
+numpy>=1.26
+pandas>=2.2
+pymysql>=1.1
+python-dateutil>=2.9
